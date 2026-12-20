@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kairo Residences — Cantilevered blackened-cedar, honed limestone, and bronze-glass cliffside residences. One line, an entire home.">
+  <title>Kairo Residences — Architectural Cliffside Estates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#communities">Skip journey</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Kairo Residences home">
+        <span class="brand-name">KAIRO</span>
+        <span class="brand-sub">RESIDENCES</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#top" class="nav-jump" data-jump="0.02">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#communities">COMMUNITIES</a>
+        <a href="#contact">CONTACT</a>
+        <button type="button" class="nav-night-btn" id="navNightBtn">NIGHT</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="portal-btn" id="openPortalBtn">CLIENT PORTAL</button>
+        <button type="button" class="champagne-cta open-booking-btn">BOOK A PRIVATE VIEWING</button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#top" data-jump="0.02">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#communities">COMMUNITIES</a>
+      <a href="#contact">CONTACT</a>
+      <button type="button" class="champagne-cta open-booking-btn">BOOK A PRIVATE VIEWING</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 4-Act Scroll-Driven Architectural Journey -->
+    <section class="odyssey-sequence" id="odysseySequence" aria-label="Kairo Residence architectural tour">
+      <div class="odyssey-stage" id="odysseyStage">
+        <div class="stage-media">
+          <img
+            src="assets/frames/frame_0001.webp"
+            alt="Cantilevered blackened-cedar and limestone architectural model resting on floorplan blueprint"
+            class="stage-poster"
+            id="stagePoster"
+            width="1920"
+            height="1080"
+            decoding="sync"
+          >
+          <canvas class="stage-canvas" id="stageCanvas" aria-hidden="true"></canvas>
+          <img
+            src="assets/kairo-midnight-2k.png"
+            alt="Kairo Residence cantilevered infinity pool terrace illuminated at midnight"
+            class="midnight-layer"
+            id="midnightLayer"
+            width="2048"
+            height="1152"
+          >
+          <div class="stage-scrim" aria-hidden="true"></div>
+        </div>
+
+        <!-- Edge Carousel Arrows matching reference screenshot -->
+        <button type="button" class="stage-arrow stage-arrow--prev" id="prevActBtn" aria-label="Previous architectural act">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m15 18-6-6 6-6"/>
+          </svg>
+        </button>
+        <button type="button" class="stage-arrow stage-arrow--next" id="nextActBtn" aria-label="Next architectural act">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </button>
+
+        <div class="stage-overlay">
+          <!-- Top-Center Stage Headlines -->
+          <div class="headline-band" aria-live="polite">
+            <div class="act-head is-active" data-act="0">
+              <h1>ONE LINE. AN ENTIRE HOME.</h1>
+              <p>A cantilevered blackened-cedar and limestone cliff residence drafted from a single horizon datum.</p>
+            </div>
+            <div class="act-head" data-act="1">
+              <h2>YOUR JOURNEY STARTS HERE.</h2>
+              <p>Bronze-framed pivot glass opens straight into a cedar-lined double-height living sanctuary.</p>
+            </div>
+            <div class="act-head" data-act="2">
+              <h2>SPACE FOLLOWS THE JOURNEY.</h2>
+              <p>Linear basalt fire, sculpted floating glass light, and unobstructed sightlines to the sea.</p>
+            </div>
+            <div class="act-head" data-act="3">
+              <h2>THE VIEW WAS DESIGNED FIRST.</h2>
+              <p>Cantilevered travertine terrace suspended above coastal cliffs — toggle daylight or midnight below.</p>
+            </div>
+            <div class="act-head act-head--quiet" data-act="4">
+              <span class="act-eyebrow">EXPLODED ISOMETRIC · SECTION 04</span>
+            </div>
+          </div>
+
+          <!-- Act 0 Bottom 4 Architectural Thumbnails Strip -->
+          <div class="thumb-strip is-visible" id="thumbStrip" aria-label="Residence views">
+            <button type="button" class="thumb-card is-current" data-jump="0.02">
+              <img src="assets/frames/frame_0015.webp" alt="Cantilevered cedar maquette on blueprint">
+              <span>01 · Maquette</span>
+            </button>
+            <button type="button" class="thumb-card" data-jump="0.35">
+              <img src="assets/frames/frame_0125.webp" alt="Double-height living pavilion with linear fireplace">
+              <span>02 · Living Pavilion</span>
+            </button>
+            <button type="button" class="thumb-card" data-jump="0.63">
+              <img src="assets/frames/frame_0226.webp" alt="Infinity pool deck overlooking coastal cliffs">
+              <span>03 · Horizon Pool</span>
+            </button>
+            <button type="button" class="thumb-card" data-jump="0.96">
+              <img src="assets/frames/frame_0345.webp" alt="Isometric architectural cutaway of Residence 04">
+              <span>04 · Cutaway Plan</span>
+            </button>
+          </div>
+
+          <!-- Act 3 Interactive SUNSET / MIDNIGHT Toggle -->
+          <div class="atmosphere-toggle" id="atmosphereToggle">
+            <button type="button" class="atmo-btn is-active" data-mode="sunset">SUNSET</button>
+            <button type="button" class="atmo-btn" data-mode="midnight">MIDNIGHT</button>
+          </div>
+
+          <!-- Act 4 Isometric Cutaway Spec Overlay ("VILLA 04" / "YOUR ODYSSEY ENDS AT THE HORIZON.") -->
+          <div class="cutaway-hud" id="cutawayHud">
+            <div class="spec-sheet">
+              <span class="spec-title">RESIDENCE 04</span>
+              <span class="spec-sub">ARCHITECTURAL DOSSIER</span>
+              <dl>
+                <div><dt>Status</dt><dd>AVAILABLE</dd></div>
+                <div><dt>Living Area</dt><dd>6,840 SQ FT</dd></div>
+                <div><dt>Terrace &amp; Pool</dt><dd>2,950 SQ FT</dd></div>
+                <div><dt>Bedrooms</dt><dd>5 EN-SUITE</dd></div>
+                <div><dt>Structure</dt><dd>CHARRED CEDAR &amp; TRAVERTINE</dd></div>
+                <div><dt>Completion</dt><dd>Q4 2026</dd></div>
+                <div><dt>Orientation</dt><dd>WEST-SOUTHWEST</dd></div>
+              </dl>
+            </div>
+
+            <div class="cutaway-center-cta">
+              <button type="button" class="champagne-cta open-booking-btn">BOOK A PRIVATE VIEWING</button>
+            </div>
+
+            <div class="cutaway-right-callout">
+              <span class="callout-code">RESIDENCE 04</span>
+              <span class="callout-rule" aria-hidden="true"></span>
+              <h3>YOUR ODYSSEY ENDS<br>AT THE HORIZON.</h3>
+            </div>
+          </div>
+
+          <!-- Bottom-Center Pagination Dots -->
+          <div class="act-dots" role="tablist" aria-label="Odyssey chapters">
+            <button type="button" class="act-dot is-active" data-jump="0.02" aria-label="Stage 1: Blueprint Maquette"></button>
+            <button type="button" class="act-dot" data-jump="0.24" aria-label="Stage 2: Entrance Threshold"></button>
+            <button type="button" class="act-dot" data-jump="0.38" aria-label="Stage 3: Living Pavilion"></button>
+            <button type="button" class="act-dot" data-jump="0.63" aria-label="Stage 4: Sunset or Midnight Pool"></button>
+            <button type="button" class="act-dot" data-jump="0.96" aria-label="Stage 5: Isometric Cutaway"></button>
+          </div>
+        </div>
+
+        <!-- Bottom-Right Circular Gold Film & Concierge Icon -->
+        <button type="button" class="concierge-fab" id="openFilmBtn" aria-label="Watch full 1080p residence film">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5.5v13l11-6.5-11-6.5Z"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Reduced Motion Fallback -->
+    <section class="reduced-summary" aria-label="Architectural journey stages">
+      <div class="container">
+        <div class="reduced-grid">
+          <div><h3>01 · One Line. An Entire Home.</h3><p>Cantilevered blackened cedar and travertine drafted along a single coastal datum.</p></div>
+          <div><h3>02 · Space Follows the Journey</h3><p>Bronze pivot entry opening into a double-height cedar living room and basalt hearth.</p></div>
+          <div><h3>03 · The View Was Designed First</h3><p>Cantilevered infinity water deck suspended over coastal cliffs in Sunset or Midnight modes.</p></div>
+          <div><h3>04 · Residence 04 Cutaway</h3><p>6,840 sq ft across two light-filled levels with 5 en-suite ocean bedrooms.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Architecture Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="section-kicker">ARCHITECTURAL PHILOSOPHY</p>
+          <h2 class="section-title">Drafted on paper before touching the cliff.</h2>
+        </div>
+
+        <div class="about-copy">
+          <p>Every Kairo estate begins as a continuous elevation line drawn toward the sea horizon. Charred Japanese cedar cladding weathers naturally against coastal salt air while honed Roman travertine piers anchor the cantilevered living volume into solid bedrock.</p>
+          <div class="about-metrics">
+            <div><strong>142 ft</strong><span>Cliff Elevation</span></div>
+            <div><strong>18 m</strong><span>Zero-Edge Pool Span</span></div>
+            <div><strong>04</strong><span>Private Cliffside Plots</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Communities Section -->
+    <section class="section communities-section" id="communities">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">COASTAL COMMUNITIES</p>
+            <h2 class="section-title">Three cliffside enclaves currently releasing.</h2>
+          </div>
+          <a href="#top" class="replay-link" id="replayJourneyBtn">REPLAY ARCHITECTURAL JOURNEY ↑</a>
+        </div>
+
+        <div class="community-grid">
+          <article class="community-card">
+            <img src="assets/frames/frame_0035.webp" alt="Residence 04 architectural maquette" loading="lazy">
+            <div class="community-body">
+              <span class="comm-loc">BIG SUR · CALIFORNIA</span>
+              <h3>Residence 04 — Pine Ridge</h3>
+              <p>6,840 sq ft cantilevered blackened-cedar villa with cantilevered turquoise-slate infinity pool.</p>
+              <div class="comm-foot">
+                <span>$11.8M · Available</span>
+                <button type="button" class="text-btn open-booking-btn">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="community-card">
+            <img src="assets/frames/frame_0130.webp" alt="Double-height living room with linear fireplace and ocean horizon" loading="lazy">
+            <div class="community-body">
+              <span class="comm-loc">INE COAST · KYOTO PREFECTURE</span>
+              <h3>Residence 07 — Sea Cedar House</h3>
+              <p>Double-height cedar soffits, private basalt courtyard, and unobstructed Sea of Japan bluff horizon.</p>
+              <div class="comm-foot">
+                <span>$9.4M · Pre-Release</span>
+                <button type="button" class="text-btn open-booking-btn">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="community-card">
+            <img src="assets/kairo-midnight-2k.png" alt="Midnight infinity terrace above coastal cliffs" loading="lazy">
+            <div class="community-body">
+              <span class="comm-loc">MENORCA · BALEARIC ISLANDS</span>
+              <h3>Residence 02 — Midnight Horizon</h3>
+              <p>Honed travertine terraces engineered for twilight reflection above the western Mediterranean cliff.</p>
+              <div class="comm-foot">
+                <span>$10.6M · Private Showing</span>
+                <button type="button" class="text-btn open-booking-btn">Inquire</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-box">
+        <div>
+          <p class="section-kicker">PRIVATE OFFICE</p>
+          <h2 class="section-title">Request blueprints, CAD sections, or a cliffside tour.</h2>
+          <p class="contact-sub">Our principal architect meets privately on-site or at our Zurich and Carmel studios.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="contactName" required placeholder="Full name">
+          <input type="email" id="contactEmail" required placeholder="you@domain.com">
+          <select id="contactEstate" aria-label="Residence of interest">
+            <option value="Residence 04 — Big Sur Ridge">Residence 04 — Big Sur Ridge</option>
+            <option value="Residence 07 — Kyoto Sea Cedar">Residence 07 — Kyoto Sea Cedar</option>
+            <option value="Residence 02 — Menorca Horizon">Residence 02 — Menorca Horizon</option>
+          </select>
+          <button type="submit" class="champagne-cta champagne-cta--full">REQUEST ARCHITECTURAL DOSSIER</button>
+          <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-name">KAIRO RESIDENCES</span>
+        <p>Cantilevered timber &amp; limestone cliff estates. Journey rendered in Google Flow (1080p Omni + 2K Nano Banana 3).</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">Architecture</a>
+        <a href="#communities">Communities</a>
+        <a href="#contact">Private Office</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Private Viewing Modal -->
+  <div class="modal-backdrop" id="bookingModal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+      <div class="modal-head">
+        <div>
+          <span class="section-kicker">PRIVATE APPOINTMENT</span>
+          <h2 id="bookingTitle">Book a Private Viewing</h2>
+        </div>
+        <button type="button" class="close-btn" id="closeBookingBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <form class="contact-form" id="bookingForm">
+        <input type="text" id="bookName" required placeholder="Your name">
+        <input type="email" id="bookEmail" required placeholder="Email address">
+        <input type="text" id="bookDate" placeholder="Preferred month or viewing window (e.g. Sunset / Q1 2027)">
+        <button type="submit" class="champagne-cta champagne-cta--full">CONFIRM VIEWING REQUEST</button>
+        <p class="form-status" id="bookingStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Client Portal Modal -->
+  <div class="modal-backdrop" id="portalModal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="portalTitle">
+      <div class="modal-head">
+        <div>
+          <span class="section-kicker">OWNER &amp; ARCHITECT PORTAL</span>
+          <h2 id="portalTitle">Client Dossier Access</h2>
+        </div>
+        <button type="button" class="close-btn" id="closePortalBtn" aria-label="Close portal">&times;</button>
+      </div>
+      <form class="contact-form" id="portalForm">
+        <input type="email" id="portalEmail" required placeholder="Registered owner email">
+        <input type="text" id="portalCode" required placeholder="Residence dossier key (e.g. KR-04)">
+        <button type="submit" class="champagne-cta champagne-cta--full">ENTER DOSSIER VAULT</button>
+        <p class="form-status" id="portalStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Full 1080p Film Modal -->
+  <div class="modal-backdrop" id="filmModal" hidden>
+    <div class="modal-panel modal-panel--film" role="dialog" aria-modal="true" aria-labelledby="filmTitle">
+      <div class="modal-head">
+        <div>
+          <span class="section-kicker">FULL HD 1080P · 15S JOURNEY</span>
+          <h2 id="filmTitle">Kairo Residence 04 — Architectural Film</h2>
+        </div>
+        <button type="button" class="close-btn" id="closeFilmBtn" aria-label="Close film">&times;</button>
+      </div>
+      <video id="journeyFilmVideo" controls playsinline preload="metadata" poster="assets/frames/frame_0001.webp">
+        <source src="assets/kairo-journey-1080p.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
